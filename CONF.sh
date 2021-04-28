@@ -86,6 +86,7 @@ fi
 # for the daily d-i builds. If not set, uses the official d-i images from
 # the Debian mirror.
 #export DI_WWW_HOME=default
+export DI_WWW_HOME=http://hamburg.home/~kibi/d-i
 
 # Version number, "10.11.0", "11.1.0", "testing", etc
 export DEBVERSION="12.0.0"
