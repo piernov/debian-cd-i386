@@ -99,7 +99,7 @@ export DI_DIST=$DI_CODENAME
 # Include local packages in the build
 #export LOCAL=1
 # Automatically update the Packages file(s) for the "local" repository?
-#UPDATE_LOCAL=1
+UPDATE_LOCAL=1
 
 # Number of CD/DVDs to build; comment out to build full set
 MAX_CDS=1
