@@ -231,6 +231,7 @@ export loong64_MKISOFS_OPTS="-as mkisofs -r -checksum_algorithm_iso sha256,sha51
 # firmware like Baytrail or some models of Apple iMac. To disable
 # this, uncomment the following:
 # export DISABLE_UEFI_32=1
+export DISABLE_UEFI_32=1
 
 # Keyring (defaults):
 #export ARCHIVE_KEYRING_PACKAGE=debian-archive-keyring
