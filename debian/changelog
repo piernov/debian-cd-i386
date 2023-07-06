@@ -1,7 +1,7 @@
 debian-cd (3.2.1+deb12u1) UNRELEASED; urgency=medium
 
   [ Steve McIntyre ]
-  Backports from master for bookworm builds:
+  Backports cherry-picked from master for bookworm builds:
   * Add a way to exclude named firmware packages from media, so we can
     control which packages are included - see
     tasks/$codename/firmware-exclude. Closes: #1032071
