@@ -1,11 +1,15 @@
 debian-cd (3.2.1+deb12u1) UNRELEASED; urgency=medium
 
-  [ Steve McIntyre ]
   Backports cherry-picked from master for bookworm builds:
+  [ Steve McIntyre ]
   * Add a way to exclude named firmware packages from media, so we can
     control which packages are included - see
     tasks/$codename/firmware-exclude. Closes: #1032071
   * Tweak sizes slightly for BD media.
+
+  [ Guido Berhoerster ]
+  * Update DebianEdu installer banner and syslinux splash image
+    for bookworm
 
  -- Steve McIntyre <93sam@debian.org>  Mon, 12 Jun 2023 08:18:58 +0100
 
