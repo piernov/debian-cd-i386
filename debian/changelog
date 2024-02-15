@@ -6,6 +6,7 @@ debian-cd (3.2.1+deb12u1) UNRELEASED; urgency=medium
     control which packages are included - see
     tasks/$codename/firmware-exclude. Closes: #1032071
   * Tweak sizes slightly for BD media.
+  * Fix counting of images at build time. Closes: #1063858
 
   [ Guido Berhoerster ]
   * Update DebianEdu installer banner and syslinux splash image
