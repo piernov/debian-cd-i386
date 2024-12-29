@@ -89,7 +89,7 @@ fi
 export DI_WWW_HOME=http://hamburg.home/~kibi/d-i
 
 # Version number, "10.11.0", "11.1.0", "testing", etc
-export DEBVERSION="12.0.0"
+export DEBVERSION="13.0.0"
 
 # Official or non-official set.
 # NOTE: THE "OFFICIAL" DESIGNATION IS ONLY ALLOWED FOR IMAGES AVAILABLE
