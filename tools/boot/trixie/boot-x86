@@ -58,6 +58,7 @@ else
 fi
 DI_WWW_HOME_i386=$(echo $DI_WWW_HOME | sed 's/amd64/i386/g')
 DI_WWW_HOME_amd64=$(echo $DI_WWW_HOME | sed 's/i386/amd64/g')
+echo "INFO: Using DI_WWW_HOME=$DI_WWW_HOME"
 
 case "$MKISOFS" in
     *xorriso*)
