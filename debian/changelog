@@ -12,6 +12,9 @@ debian-cd (3.2.1+deb12u1) UNRELEASED; urgency=medium
   * Update DebianEdu installer banner and syslinux splash image
     for bookworm
 
+  [ Diego Escalante Urrelo]
+  * Close <li> tags to avoid warnings on some browsers
+
  -- Steve McIntyre <93sam@debian.org>  Mon, 12 Jun 2023 08:18:58 +0100
 
 debian-cd (3.2.1) unstable; urgency=medium
